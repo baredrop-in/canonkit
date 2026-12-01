@@ -1,0 +1,11 @@
+{
+  "name": "canonkit",
+  "owner": { "name": "canonkit contributors" },
+  "plugins": [
+    {
+      "name": "canonkit",
+      "source": "./",
+      "description": "A lockfile for decisions: keeps AI agents from using retired names, old designs and superseded files."
+    }
+  ]
+}

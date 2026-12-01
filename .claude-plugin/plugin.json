@@ -1,0 +1,8 @@
+{
+  "name": "canonkit",
+  "version": "0.1.0",
+  "description": "A lockfile for decisions: keeps AI agents from using retired names, old designs and superseded files. Session-start summary, refusals at the tool call, and a skill that writes decisions to the canon before building.",
+  "author": { "name": "canonkit contributors" },
+  "license": "MIT",
+  "keywords": ["canon", "decisions", "context", "stale", "agents", "lockfile"]
+}

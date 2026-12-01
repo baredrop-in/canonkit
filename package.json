@@ -1,0 +1,13 @@
+{
+  "name": "canonkit",
+  "version": "0.1.0",
+  "description": "A lockfile for decisions: versioned decisions, designs and artifacts that AI agents and repos pin, with refusals for retired names, files and links.",
+  "type": "module",
+  "bin": { "canonkit": "bin/canonkit.mjs" },
+  "files": ["bin", "hooks", "skills", ".claude-plugin", "action.yml", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/canonkit.test.mjs" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/baredrop-in/canonkit.git" },
+  "keywords": ["ai-agents", "claude-code", "context", "decisions", "lockfile", "design-system", "governance"]
+}
